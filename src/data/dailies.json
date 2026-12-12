@@ -1,0 +1,226 @@
+{
+ "counters": {
+  "60000001": {
+   "name": "Énergie Od",
+   "group": "Énergie",
+   "kind": "energy",
+   "icon": "/images/ui/resource/texture/item/etc/icon_item_odenergy_a_001.webp"
+  },
+  "60000201": {
+   "name": "Grotte de Krao",
+   "difficulty": "Exploration",
+   "group": "Expéditions",
+   "kind": "boss",
+   "cost": 20,
+   "icon": "/images/ui/resource/texture/portrait/portrait_256/ut_256_mob_berc_01.webp"
+  },
+  "60008201": {
+   "name": "Creuset de l'Abîme : Ludra",
+   "difficulty": "Conquête",
+   "group": "Zone sacrée",
+   "kind": "boss",
+   "cost": 40,
+   "icon": "/images/ui/resource/texture/portrait/portrait_256/ut_256_mob_durbati_01_v01.webp"
+  },
+  "60005301": {
+   "name": "Base de Recherche Deus",
+   "difficulty": "Transcendance",
+   "group": "Expéditions",
+   "kind": "boss",
+   "cost": 40,
+   "icon": "/images/ui/resource/texture/portrait/portrait_256/ut_256_mob_atiel_01.webp"
+  },
+  "60005503": {
+   "name": "Base de Recherche Deus",
+   "difficulty": "Transcendance",
+   "group": "Expéditions",
+   "kind": "boss",
+   "cost": 40,
+   "icon": "/images/ui/resource/texture/portrait/portrait_256/ut_256_mob_atiel_01.webp"
+  },
+  "60005806": {
+   "name": "Base de Recherche Deus",
+   "difficulty": "Transcendance",
+   "group": "Expéditions",
+   "kind": "boss",
+   "cost": 40,
+   "icon": "/images/ui/resource/texture/portrait/portrait_256/ut_256_mob_atiel_01.webp"
+  },
+  "61005209": {
+   "name": "Base de Recherche Deus",
+   "difficulty": "Transcendance",
+   "group": "Expéditions",
+   "kind": "boss",
+   "cost": 40,
+   "icon": "/images/ui/resource/texture/portrait/portrait_256/ut_256_mob_atiel_01.webp"
+  },
+  "60006301": {
+   "name": "Arkanis Fragmenté",
+   "difficulty": "Transcendance",
+   "group": "Expéditions",
+   "kind": "boss",
+   "cost": 40,
+   "icon": "/images/ui/resource/texture/portrait/portrait_256/ut_256_mob_thalythra_01.webp"
+  },
+  "60006503": {
+   "name": "Arkanis Fragmenté",
+   "difficulty": "Transcendance",
+   "group": "Expéditions",
+   "kind": "boss",
+   "cost": 40,
+   "icon": "/images/ui/resource/texture/portrait/portrait_256/ut_256_mob_thalythra_01.webp"
+  },
+  "60006806": {
+   "name": "Arkanis Fragmenté",
+   "difficulty": "Transcendance",
+   "group": "Expéditions",
+   "kind": "boss",
+   "cost": 40,
+   "icon": "/images/ui/resource/texture/portrait/portrait_256/ut_256_mob_thalythra_01.webp"
+  },
+  "61006209": {
+   "name": "Arkanis Fragmenté",
+   "difficulty": "Transcendance",
+   "group": "Expéditions",
+   "kind": "boss",
+   "cost": 40,
+   "icon": "/images/ui/resource/texture/portrait/portrait_256/ut_256_mob_thalythra_01.webp"
+  },
+  "60000101": {
+   "name": "Grotte de Krao",
+   "difficulty": "Conquête",
+   "group": "Expéditions",
+   "kind": "boss",
+   "cost": 40,
+   "icon": "/images/ui/resource/texture/portrait/portrait_256/ut_256_mob_berc_01.webp"
+  },
+  "60000401": {
+   "name": "Grotte de Krao",
+   "difficulty": "",
+   "group": "Expéditions",
+   "kind": "boss",
+   "cost": 40,
+   "icon": "/images/ui/resource/texture/portrait/portrait_256/ut_256_mob_berc_01.webp"
+  },
+  "60003201": {
+   "name": "Draupnir",
+   "difficulty": "Conquête",
+   "group": "Expéditions",
+   "kind": "boss",
+   "cost": 40,
+   "icon": "/images/ui/resource/texture/portrait/ut_npc_portrait_bakarma_02.webp"
+  },
+  "60003301": {
+   "name": "Draupnir",
+   "difficulty": "",
+   "group": "Expéditions",
+   "kind": "boss",
+   "cost": 40,
+   "icon": "/images/ui/resource/texture/portrait/ut_npc_portrait_bakarma_02.webp"
+  },
+  "60001201": {
+   "name": "Canyon Urugugu",
+   "difficulty": "Conquête",
+   "group": "Expéditions",
+   "kind": "boss",
+   "cost": 40,
+   "icon": "/images/ui/resource/texture/portrait/portrait_256/ut_256_mob_owltros_01_v01.webp"
+  },
+  "60001301": {
+   "name": "Canyon Urugugu",
+   "difficulty": "",
+   "group": "Expéditions",
+   "kind": "boss",
+   "cost": 40,
+   "icon": "/images/ui/resource/texture/portrait/portrait_256/ut_256_mob_owltros_01_v01.webp"
+  },
+  "60007201": {
+   "name": "Île Céleste de Vakron",
+   "difficulty": "Conquête",
+   "group": "Expéditions",
+   "kind": "boss",
+   "cost": 40,
+   "icon": "/images/ui/resource/texture/portrait/portrait_256/ut_256_mob_eleking_01.webp"
+  },
+  "60007301": {
+   "name": "Île Céleste de Vakron",
+   "difficulty": "",
+   "group": "Expéditions",
+   "kind": "boss",
+   "cost": 40,
+   "icon": "/images/ui/resource/texture/portrait/portrait_256/ut_256_mob_eleking_01.webp"
+  },
+  "60002201": {
+   "name": "Temple Divin du Feu",
+   "difficulty": "Conquête",
+   "group": "Expéditions",
+   "kind": "boss",
+   "cost": 40,
+   "icon": "/images/ui/resource/texture/portrait/portrait_256/ut_256_mob_cromede_01.webp"
+  },
+  "60002301": {
+   "name": "Temple Divin du Feu",
+   "difficulty": "",
+   "group": "Expéditions",
+   "kind": "boss",
+   "cost": 40,
+   "icon": "/images/ui/resource/texture/portrait/portrait_256/ut_256_mob_cromede_01.webp"
+  },
+  "60009201": {
+   "name": "Grotte de la Corne Féroce",
+   "difficulty": "Conquête",
+   "group": "Expéditions",
+   "kind": "boss",
+   "cost": 40,
+   "icon": "/images/ui/resource/texture/portrait/portrait_256/ut_256_mob_ferk_01_v01.webp"
+  },
+  "60009301": {
+   "name": "Grotte de la Corne Féroce",
+   "difficulty": "",
+   "group": "Expéditions",
+   "kind": "boss",
+   "cost": 40,
+   "icon": "/images/ui/resource/texture/portrait/portrait_256/ut_256_mob_ferk_01_v01.webp"
+  },
+  "60003101": {
+   "name": "Draupnir",
+   "difficulty": "Exploration",
+   "group": "Expéditions",
+   "kind": "boss",
+   "cost": 40,
+   "icon": "/images/ui/resource/texture/portrait/ut_npc_portrait_bakarma_02.webp"
+  },
+  "60001101": {
+   "name": "Canyon Urugugu",
+   "difficulty": "Exploration",
+   "group": "Expéditions",
+   "kind": "boss",
+   "cost": 20,
+   "icon": "/images/ui/resource/texture/portrait/portrait_256/ut_256_mob_owltros_01_v01.webp"
+  },
+  "60007101": {
+   "name": "Île Céleste de Vakron",
+   "difficulty": "Exploration",
+   "group": "Expéditions",
+   "kind": "boss",
+   "cost": 40,
+   "icon": "/images/ui/resource/texture/portrait/portrait_256/ut_256_mob_eleking_01.webp"
+  },
+  "60002101": {
+   "name": "Temple Divin du Feu",
+   "difficulty": "Exploration",
+   "group": "Expéditions",
+   "kind": "boss",
+   "cost": 30,
+   "icon": "/images/ui/resource/texture/portrait/portrait_256/ut_256_mob_cromede_01.webp"
+  },
+  "60009101": {
+   "name": "Grotte de la Corne Féroce",
+   "difficulty": "Exploration",
+   "group": "Expéditions",
+   "kind": "boss",
+   "cost": 40,
+   "icon": "/images/ui/resource/texture/portrait/portrait_256/ut_256_mob_ferk_01_v01.webp"
+  }
+ }
+}

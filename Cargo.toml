@@ -1,0 +1,37 @@
+[package]
+name = "aion2_companion"
+version = "0.1.0"
+edition = "2021"
+description = "Suivi de builds + DPS meter (capture passive Npcap) pour AION 2"
+
+[dependencies]
+eframe = "0.29"
+egui_plot = "0.29"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+libloading = "0.8"
+chrono = "0.4"
+ureq = "2.10"
+flate2 = "1"
+image = { version = "0.25", default-features = false, features = ["png", "webp", "jpeg"] }
+rustfft = "6"
+
+[dependencies.windows-sys]
+version = "0.59"
+features = [
+    "Win32_Foundation",
+    "Win32_Graphics_Gdi",
+    "Win32_Networking_WinSock",
+    "Win32_NetworkManagement_IpHelper",
+    "Win32_System_Diagnostics_Debug",
+    "Win32_System_Diagnostics_ToolHelp",
+    "Win32_System_LibraryLoader",
+    "Win32_System_Threading",
+    "Win32_UI_Input_KeyboardAndMouse",
+    "Win32_UI_WindowsAndMessaging",
+]
+
+[profile.release]
+opt-level = 3
+strip = false
+debug = 1

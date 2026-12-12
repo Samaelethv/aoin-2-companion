@@ -1,0 +1,369 @@
+11000000	Équipement d'arme de Gladiateur
+11010000	Coup féroce lacérant
+11020000	Coup acéré
+11030000	Frappe de rupture
+11040000	Frappe courroucée
+11050000	Onde broyeuse
+11060000	Vague frénétique
+11080000	Lancer de lame
+11090000	Danse des lames
+11100000	Coup féroce anéantissant
+11110000	Blocage ciblé
+11120000	Absorption de sang
+11130000	Armure d'équilibre
+11140000	Rugissement intimidant
+11170000	Fracas
+11180000	Frappe téméraire
+11190000	Frappe bondissante
+11200000	Entaille de cheville
+11210000	Fracas de cheville
+11230000	Ruée
+11240000	Vague de courroux
+11250000	Bénédiction de Zikel
+11260000	Dissipation de choc
+11270000	Posture de survie
+11280000	Lame déferlante
+11290000	Épée dévastatrice
+11300000	Contrainte aérienne
+11310000	Avènement funeste
+11320000	Explosion de courroux
+11330000	Coup de folie
+11340000	Lame vampirique
+11350000	Frappe courroucée
+11360000	Coup de ruée
+11370000	Chute forcée
+11380000	Persévérance
+11390000	Explosion de fureur
+11400000	Position de charge
+11410000	Armure d'onde
+11420000	Coup fracassant
+11430000	Entrave forcée
+11440000	Frappe ascendante
+11450000	Ruée fracturante
+11460000	Ruée destructrice
+11470000	Ruée de dégainage
+11700000	Frappe d'assaut
+11710000	Posture de survie
+11720000	Armure de protection
+11730000	Absorption de sang
+11740000	Détection des faiblesses
+11750000	Préparation d'attaque
+11760000	Coup de choc
+11770000	Impulsion destructrice
+11780000	Riposte habile
+11790000	Volonté de survie
+11800000	Rupture meurtrière
+12010000	Frappe féroce
+12020000	Frappe décisive
+12030000	Frappe désespérée
+12040000	Frappes successives
+12060000	Frappe punitive
+12070000	Bouclier de l'anéantissement
+12090000	Châtiment
+12100000	Coup puissant au bouclier
+12110000	Bouclier de protection
+12120000	Provocation
+12130000	Capture
+12190000	Armure double
+12200000	Armure d'équilibre
+12220000	Grappin
+12230000	Armure noble
+12240000	Jugement
+12250000	Protection du compagnon
+12260000	Dissipation de choc
+12270000	Coup féroce fragilisant
+12300000	Annihilation
+12310000	Châtiment du Seigneur Empyréen
+12320000	Bouclier de Nezekan
+12330000	Capture
+12340000	Frénésie d'éclairs
+12350000	Frappe d'égide
+12410000	Membre du Clan de Lame Exécutrice
+12420000	Tempête de lames
+12430000	Charge au bouclier
+12440000	Coup menaçant
+12450000	Bannière de champ de bataille
+12700000	Fureur d'assaut
+12710000	Santé renforcée
+12720000	Bouclier protecteur
+12730000	Bénédiction punitive
+12740000	Défense blindée
+12750000	Sceau de garde
+12760000	Coup de choc
+12770000	Rugissement d'outrage
+12780000	Exaltation
+12790000	Volonté de survie
+12800000	Bloquer la douleur
+13010000	Entaille rapide
+13020000	Lancer de lame obscure
+13030000	Taillade brisante
+13040000	Taillade véloce
+13050000	Entaille éclair
+13060000	Attaque surprise
+13070000	Embuscade
+13080000	Position d'Esquive
+13090000	Poursuite de lame d'ombre
+13100000	Rugissement bestial
+13110000	Coup de pied arrière sauvage
+13120000	Fracas sauvage
+13130000	Explosion de glyphe
+13140000	Pas de l'ombre
+13150000	Accord frénétique
+13160000	Application de poison
+13170000	Soif de sang déferlante
+13180000	Marche de l'ombre
+13210000	Taillade tourbillonnante
+13220000	Chute de l'ombre
+13230000	Entrave aérienne
+13240000	Massacre aérien
+13250000	Bombe fumigène
+13260000	Dissipation de choc
+13270000	Croc sauvage
+13280000	Spirale tranchante
+13290000	Préparation à l'assassinat
+13300000	Dague de Triniel
+13310000	Clone illusoire
+13330000	Taillade tempête
+13340000	Tempête déferlante
+13350000	Coup au cœur
+13360000	Infiltration
+13370000	Contrat d'esquive
+13380000	Frappe obscure
+13390000	Pacte de célérité
+13700000	Embuscade d'assaut
+13710000	Sixième sens aiguisé
+13720000	Exploitation de faiblesse
+13730000	Application de poison
+13740000	Coup puissant arrière
+13750000	Position d'assaut
+13760000	Coup de choc
+13770000	Posture d'embuscade
+13780000	Brise-défense
+13790000	Pacte de revitalisation
+13800000	Détermination
+14010000	Visée de flèche
+14020000	Tir précis
+14030000	Tirs successifs
+14040000	Flèche en spirale
+14050000	Flèche perçante
+14060000	Flèche du Griffon
+14070000	Flèche oppressive
+14080000	Flèche déchirante
+14090000	Flèche à marque
+14100000	Flèche tempête
+14110000	Flèche de tempête
+14120000	Coup de pied surprise
+14130000	Flèche à traquenard
+14140000	Flèche d'entrave
+14150000	Flèche illusoire
+14160000	Flèche de scellage
+14170000	Piège à explosion
+14180000	Piège contraignant
+14190000	Furtivité
+14200000	Frappe de guérilla
+14210000	Œil de rafale rapide
+14220000	Arc de bénédiction
+14230000	Flèche explosive
+14240000	Image rémanente
+14250000	Détermination du chasseur (active)
+14260000	Dissipation de choc
+14270000	Tempête de flèches
+14290000	Flèche de l'espace-temps
+14300000	Flèche de poussière
+14310000	Pouvoir de Vaizel
+14320000	Coup de pied d'impact
+14330000	Volée de flèches
+14340000	Tir rapide
+14350000	Souffle de mère nature
+14360000	Flèche explosive
+14370000	Flèche de foudre
+14380000	Tir de soutien
+14700000	Châtiment d'assaut
+14710000	Œil vigilant
+14720000	Tirs concentrés
+14730000	Vigueur du vent
+14740000	Œil de concentration
+14750000	Détermination du chasseur
+14760000	Résolution inébranlable
+14770000	Œil d'entrave
+14780000	Tir au corps à corps
+14790000	Pacte de revitalisation
+14800000	Âme du chasseur
+15000000	Équipement d'arme de Sorcier
+15010000	Rafale de flammes
+15020000	Bombe incendiaire
+15030000	Explosion
+15040000	Harpon de feu
+15050000	Flamme explosive
+15060000	Feu de l'enfer
+15080000	Vague de froid
+15090000	Chaîne de glace
+15100000	Onde de froid
+15110000	Entrave d'hiver
+15120000	Châtiment glacial
+15130000	Âme immobilisée
+15140000	Malédiction : Arbre
+15150000	Gel
+15160000	Barrière d'acier
+15180000	Sagesse de Vaizel
+15200000	Tempête de givre
+15210000	Flèche de feu
+15220000	Gel explosif
+15230000	Armure arctique
+15240000	Dissipation de choc
+15250000	Pyroclasme
+15270000	Invocation de flamme
+15280000	Vent glacial
+15290000	Illusion
+15300000	Espace de Lumiel
+15310000	Vœu de concentration
+15320000	Explosion à retardement
+15330000	Illusion hivernale
+15340000	Malédiction : Vieil arbre
+15350000	Explosion d'énergie magique
+15360000	Explosion divine
+15380000	Autorité de Lumiel
+15390000	Rideau de feu
+15400000	Amélioration des éléments
+15410000	Hibernation
+15700000	Bombardement d'assaut
+15710000	Marque de feu
+15720000	Robe de terre
+15730000	Vague de froid
+15740000	Robe de flamme
+15750000	Robe de froid
+15760000	Absorption d'essence
+15770000	Grâce de résistance
+15780000	Grâce d'amélioration
+15790000	Pacte de revitalisation
+15800000	Évaporation de vitalité
+16000000	Équipement d'arme de Spiritualiste
+16010000	Choc de givre
+16020000	Explosion du vide
+16030000	Tremblement de terre
+16040000	Combustion
+16050000	Appel cendré
+16060000	Drainage
+16070000	Cri de l'âme
+16080000	Cri de terreur
+16090000	Reflux magique
+16100000	Invocation : Esprit du feu
+16110000	Invocation : Esprit de l'eau
+16120000	Invocation : Esprit de vent
+16130000	Invocation : Esprit de la terre
+16140000	Attaque conjointe : Malédiction
+16150000	Attaque conjointe : Corrosion
+16160000	Protection spirituelle
+16170000	Ordre : Substitut
+16180000	Élan spirituel
+16190000	Protection d'esprit améliorée
+16200000	Dissipation de choc
+16210000	Malédiction du désespoir
+16220000	Nuage de malédiction
+16230000	Extorsion de magie
+16240000	Attaque conjointe : Assaut anéantissant
+16250000	Invocation : Esprit ancien
+16260000	Blocage magique
+16270000	Réapprovisionnement élémentaire
+16280000	Impact continu
+16290000	Renvoi : Esprit de feu
+16300000	Fusion des éléments
+16310000	Extraction de vitalité
+16330000	Domination spatiale
+16340000	Dispersion rapide
+16350000	Décimation de l'âme
+16360000	Puissance de Kaisinel
+16370000	Bénédiction des flammes
+16700000	Terreur d'assaut
+16710000	Coup d'esprit
+16720000	Protection spirituelle
+16730000	Descente de l'esprit
+16740000	Corrosion
+16750000	Revitalisation d'esprit
+16760000	Concentration mentale
+16770000	Communion spirituelle
+16780000	Unification des éléments
+16790000	Pacte de revitalisation
+16800000	Contre-courant consécutif
+17010000	Sanction de la terre
+17020000	Tonnerre et éclairs
+17030000	Décharge
+17040000	Éclair de jugement
+17050000	Châtiment divin
+17060000	Fulguration
+17070000	Enchaînement de douleur
+17080000	Sceau d'affaiblissement
+17090000	Lumière de restauration
+17100000	Lumière de soin
+17120000	Halo de récupération
+17150000	Aura sacrée
+17160000	Pouvoir de la vie
+17190000	Entrave
+17240000	Dissipation de choc
+17270000	Rédemption
+17280000	Explosion de puissance
+17290000	Absolution
+17300000	Voix funeste
+17320000	Bénédiction de régénération
+17350000	Condamnation
+17370000	Foudre déferlante
+17390000	Appel de résurrection
+17400000	Châtiment de la Terre
+17410000	Lumière de protection
+17420000	Pouvoir de Yustiel
+17430000	Prière d'amplification
+17440000	Aura noble
+17700000	Marque d'assaut
+17710000	Bénédiction chaleureuse
+17720000	Bénédiction des Seigneurs empyréens
+17730000	Grâce des Seigneurs Empyréens
+17740000	Soins renforcés
+17750000	Voile immortel
+17760000	Blocage des soins
+17770000	Prière de concentration
+17780000	Grâce de la terre
+17790000	Volonté de survie
+17800000	Bénédiction radieuse
+18010000	Coup fracassant
+18020000	Écrasement de résonance
+18030000	Écrasement foudroyant
+18040000	Frappe incandescente
+18050000	Coup éclatant
+18060000	Coup percutant
+18070000	Coup écrasant
+18080000	Coup de vague
+18090000	Frappe de ruée
+18100000	Coup ombreux
+18120000	Sort de récupération
+18130000	Coup fracturant
+18140000	Défense concentrée
+18150000	Coup de vague de chaleur
+18160000	Mantra de sprint
+18170000	Toucher guérisseur
+18190000	Mantra de l'invincibilité
+18200000	Dissipation de choc
+18210000	Écrasement sismique
+18220000	Extinction ardente
+18230000	Marque immobilisante
+18240000	Pouvoir d'obstruction
+18250000	Pouvoir de la tempête
+18290000	Frappe tournoyante
+18300000	Déchaînement de rafale
+18330000	Rage de Marchutan
+18370000	Chaîne de tempête
+18390000	Frappe déferlante
+18400000	Frappe perçante
+18410000	Frappe écrasante
+18420000	Bénédiction protectrice
+18440000	Sort de barrière
+18700000	Choc d'assaut
+18710000	Bénédiction de vie
+18720000	Garde croisée
+18730000	Cercle de protection
+18740000	Sort inspirant
+18750000	Préparation d'attaque
+18760000	Coup de choc
+18770000	Sort enragé
+18780000	Promesse de la terre
+18790000	Volonté de survie
+18800000	Promesse du vent
